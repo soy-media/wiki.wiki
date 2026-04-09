@@ -24,7 +24,7 @@ PR 리뷰 시 코멘트 앞에 **태그(라벨)** 를 붙여 의도를 명확히
 > **issue (blocking):** 배열이 비어있을 때 `IndexOutOfBoundsException`이 발생합니다.
 
 ### `suggestion` — 제안
-더 나은 방법이나 개선 아이디어를 제안할 때 사용한다. 기존 `todo`, `chore`도 이 태그로 통합한다.
+더 나은 방법이나 개선 아이디어를 제안할 때 사용한다.
 
 > **suggestion (non-blocking):** `Optional`을 사용하면 null 체크를 줄일 수 있을 것 같습니다.
 
