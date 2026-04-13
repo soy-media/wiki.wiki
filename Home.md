@@ -21,7 +21,7 @@
 
 | Section | Description |
 |:--------|:------------|
-| [🔀 PR & Review Guide](https://github.com/soy-media/wiki/wiki/PR-%EB%A6%AC%EB%B7%B0-%EC%BD%94%EB%A9%98%ED%8A%B8-%ED%83%9C%EA%B7%B8-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C) | PR 작성법 및 리뷰 컨벤션 |
+| [🔀 PR 가이드](PR-가이드) | PR 작성 전략 및 리뷰 코멘트 컨벤션 |
 
 ---
 
