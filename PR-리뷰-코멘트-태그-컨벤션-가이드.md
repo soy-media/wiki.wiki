@@ -26,7 +26,7 @@ PR 리뷰 시 코멘트 앞에 **태그(라벨)** 를 붙여 의도를 명확히
 ### `suggestion` — 제안
 더 나은 방법이나 개선 아이디어를 제안할 때 사용한다.
 
-> **suggestion (non-blocking):** `Optional`을 사용하면 null 체크를 줄일 수 있을 것 같습니다.
+> **suggestion:** `Optional`을 사용하면 null 체크를 줄일 수 있을 것 같습니다.
 
 > **suggestion (blocking):** 직접 DOM purify 함수를 구현하기보다 기존 라이브러리 사용을 권장합니다.
 
@@ -58,7 +58,7 @@ PR 리뷰 시 코멘트 앞에 **태그(라벨)** 를 붙여 의도를 명확히
 
 ## PR 승인/반려 기준 — 리뷰어 (Reviewer)
 
-- **Approve** — `praise`, `suggestion (non-blocking)`, `nitpick`만 있는 경우
+- **Approve** — `praise`, `suggestion`, `nitpick`만 있는 경우
 - **Comment** — `question`이 있거나 논의가 필요한 경우
 - **Request Changes** — `issue (blocking)` 또는 `suggestion (blocking)`가 있는 경우
 
@@ -72,7 +72,7 @@ PR 리뷰 시 코멘트 앞에 **태그(라벨)** 를 붙여 의도를 명확히
 
 - `praise` — 대응 불필요
 - `nitpick` — 간단하면 반영, 아니면 스킵 가능
-- `suggestion (non-blocking)` — 반영 여부는 작성자 재량
+- `suggestion` — 반영 여부는 작성자 재량
 
 ### ⏸️ 반영 후 머지 가능 (리리뷰 불필요)
 
